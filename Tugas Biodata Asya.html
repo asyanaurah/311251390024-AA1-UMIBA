@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Data Mahasiswa</title>
+    <style>
+        /* --- Reset & Gaya Dasar --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #ffffff;
+            color: #000000;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* --- Container Utama --- */
+        .container {
+            width: 100%;
+            max-width: 900px;
+        }
+
+        /* --- Navigation Bar --- */
+        .navbar {
+            background-color: #3b7a12; /* Warna hijau tua */
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 0;
+            margin-bottom: 25px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+
+        /* --- Judul Utama --- */
+        .main-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* --- Informasi Meta (Tag Status) --- */
+        .meta-container {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .meta-tag {
+            background-color: #a2c933; /* Warna hijau muda */
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 6px 12px;
+            text-transform: uppercase;
+        }
+
+        /* --- Pembungkus Konten --- */
+        .content-wrapper {
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+            margin-bottom: 40px;
+        }
+
+        /* Foto Profil */
+        .profile-img {
+            width: 250px;
+            height: auto;
+            object-fit: cover;
+        }
+
+        /* Tabel Biodata */
+        .info-table {
+            border-collapse: collapse;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .info-table td {
+            padding: 4px 0;
+            vertical-align: top;
+        }
+
+        .info-table td.label {
+            white-space: nowrap;
+        }
+
+        /* --- Tombol Read More --- */
+        .read-more-container {
+            text-align: right;
+            margin-top: 20px;
+        }
+
+        .read-more-btn {
+            color: #ff0000; /* Warna merah */
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .read-more-btn:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <nav class="navbar">
+            <a href="#">Beranda</a>
+            <a href="#">Biodata</a>
+            <a href="#">Akademik</a>
+            <a href="#">KRS</a>
+            <a href="#">Jadwal</a>
+        </nav>
+
+        <h1 class="main-title">Asya Naurah Zahirah</h1>
+
+        <div class="meta-container">
+            <span class="meta-tag">Posted by Asya</span>
+            <span class="meta-tag">On 21.20 | No Coment</span>
+        </div>
+
+        <div class="content-wrapper">
+            <img src="Foto/Foto Asya.JPEG.jpeg" alt="Foto Asya Naurah Zahirah" class="profile-img">
+            
+            <table class="info-table">
+                <tr>
+                    <td class="label">Nama</td>
+                    <td>&nbsp;:&nbsp;</td>
+                    <td>Asya Naurah Zahirah</td>
+                </tr>
+                <tr>
+                    <td class="label">Jenis Kelamin</td>
+                    <td>&nbsp;:&nbsp;</td>
+                    <td>Perempuan</td>
+                </tr>
+                <tr>
+                    <td class="label">Tempat Tanggal Lahir</td>
+                    <td>&nbsp;:&nbsp;</td>
+                    <td>Tangerang, 06 Mei 2007</td>
+                </tr>
+                <tr>
+                    <td class="label">Agama</td>
+                    <td>&nbsp;:&nbsp;</td>
+                    <td>Islam</td>
+                </tr>
+                <tr>
+                    <td class="label">Program Studi</td>
+                    <td>&nbsp;:&nbsp;</td>
+                    <td>S1 Manajemen</td>
+                </tr>
+                <tr>
+                    <td class="label">Perguruan Tinggi</td>
+                    <td>&nbsp;:&nbsp;</td>
+                    <td>Universitas Mitra Bangsa</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="read-more-container">
+            <a href="#" class="read-more-btn">Read More</a>
+        </div>
+    </div>
+
+</body>
+</html>
